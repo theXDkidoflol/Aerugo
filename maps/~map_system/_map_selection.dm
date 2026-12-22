@@ -6,9 +6,9 @@
 /*********************/
 
 //#define USE_MAP_TETHER
-#define USE_MAP_STELLARDELIGHT
+//#define USE_MAP_STELLARDELIGHT
 //#define USE_MAP_GROUNDBASE
-
+#define USE_MAP_HEAVENDRILL
 // Debug
 //#define USE_MAP_MINITEST
 //#define USE_MAP_LIGHTING_TEST
@@ -32,6 +32,11 @@
 // Groundbase
 #ifdef USE_MAP_GROUNDBASE
 #include "../groundbase/groundbase.dm"
+#endif
+
+// Heaven Drill
+#ifdef USE_MAP_HEAVENDRILL
+#include "../heaven_drill/heaven_drill.dm"
 #endif
 
 // Debug: Minitest
