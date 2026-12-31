@@ -1,0 +1,36 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/simulated/wall/rplastitanium,
+/area/space)
+"s" = (
+/turf/space,
+/area/space)
+"L" = (
+/turf/simulated/floor/beach/sand,
+/area/space)
+
+(1,1,1) = {"
+a
+a
+a
+"}
+(2,1,1) = {"
+a
+L
+L
+"}
+(3,1,1) = {"
+a
+a
+a
+"}
+(4,1,1) = {"
+s
+a
+a
+"}
+(5,1,1) = {"
+s
+a
+a
+"}
